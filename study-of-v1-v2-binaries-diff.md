@@ -1,10 +1,13 @@
 tl;dr -> let's use bindiff rather than xxd + diff -u, some portions are the same but shifted 
+
 Some regularities can be observed in 
 
 **Header1** 16 bytes changing each firmware
-    8 bytes     ascii               DP-24SD 
-    4 bytes     2 int16             107 23 (version firmware)
-    4 bytes     1 int32 2 int16     2019 18 12 (date du firmware)
+```
+8 bytes     ascii               DP-24SD 
+4 bytes     2 int16             107 23 (version firmware)
+4 bytes     1 int32 2 int16     2019 18 12 (date du firmware)
+```
 
 **Header2** 16 bytes changing each firmware
 ```
